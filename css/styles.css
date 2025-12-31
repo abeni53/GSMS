@@ -1,0 +1,113 @@
+body {
+    background: linear-gradient(120deg, #f4f6f9 60%, #e3f0ff 100%);
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+.card {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border: none;
+}
+
+.btn-primary {
+    background: #ff6b6b;
+    border: none;
+}
+
+.navbar {
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 2px 12px rgba(0,123,255,0.07);
+}
+
+.dashboard-header {
+    background: linear-gradient(90deg, #007bff 60%, #00c6ff 100%);
+    color: #fff;
+    padding: 32px 0 24px 0;
+    border-radius: 0 0 24px 24px;
+    margin-bottom: 32px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+
+.card-section {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+.table thead {
+    background: linear-gradient(90deg, #007bff 60%, #00c6ff 100%);
+    color: #fff;
+}
+
+.table tbody tr:hover {
+    background: #eaf4ff;
+    transition: background 0.2s;
+}
+
+.btn-primary, .btn-success, .btn-danger, .btn-warning {
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover, .btn-success:hover, .btn-danger:hover, .btn-warning:hover {
+    box-shadow: 0 4px 16px rgba(0,123,255,0.15);
+    opacity: 0.95;
+}
+
+.modal-content {
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+
+.section-title {
+    color: #007bff;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+input.form-control, select.form-control, textarea.form-control {
+    border-radius: 12px;
+    border: 1px solid #bcdffb;
+    box-shadow: 0 1px 4px rgba(0,123,255,0.04);
+}
+
+input.form-control:focus, select.form-control:focus, textarea.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 2px 8px rgba(0,123,255,0.10);
+}
+
+.alert {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,123,255,0.07);
+}
+
+footer {
+    background: linear-gradient(90deg, #007bff 60%, #00c6ff 100%);
+    color: #fff;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.07);
+    margin-top: 32px;
+    padding: 24px 0;
+}
+
+.profile-pic-top {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    z-index: 10;
+}
+.profile-pic-img {
+    border-radius: 50%;
+    border: 2px solid #007bff;
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+}

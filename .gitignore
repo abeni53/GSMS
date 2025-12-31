@@ -1,0 +1,16 @@
+# Ignore uploads and runtime artifacts
+uploads/
+uploads/*
+/.env
+/.idea/
+/.vscode/
+node_modules/
+vendor/
+composer.lock
+*.log
+*.cache
+.DS_Store
+Thumbs.db
+
+# Ignore user uploads, but keep placeholders
+!/uploads/.gitkeep
